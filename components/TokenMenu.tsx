@@ -9,12 +9,12 @@ export function TokenMenu({
         onAddToken,
         tokens
 }: TokenMenuProps) {
-    const unplacedTokens = tokens.filter(tkn => !tkn.placed);
+
 
     return (
         <div className="tokenMenu">
             <button onClick={onAddToken} className="addToken">+</button>
-            {unplacedTokens.map(token => (
+            {tokens.map(token => (
                 <div
                     key={token.id}
                     /* className="tokenMenu-token" */

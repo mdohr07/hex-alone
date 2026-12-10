@@ -103,6 +103,7 @@ body {
   bottom: 0;
   left: 50%;
   transform: translateX(-50%);
+  overflow-x: auto;
   min-width: 50%;
   max-width: 90%;
   height: 60px;
@@ -132,14 +133,6 @@ body {
   background-color: var(--color-menu-bg);
   transition: ease 0.3s;
 }
-
-/*
-.tokenMenu-token {
-  width: 50px;
-  height: 50px;
-  margin: auto 80px;
-}
-*/
 
 .token {
   position: absolute;
