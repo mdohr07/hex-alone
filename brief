@@ -1,0 +1,22 @@
+# Kernproblem
+
+VTTs wir Owlbear Rodeo sind für Gruppen gedacht. Für Solo Plays ist der Umfang größer als nötig und die Aufteilung in GM und Spieler ist hierfür eher ungünstig. Zusammengefasst werden ein paar wenige der angebotenen features tatsächlich für Solo Play benötigt.
+
+# MVV
+
+Minimum viable Version (1.0?) wäre für's erste, ein Frontend in dass man eine Karte laden kann (aus externem Tool oder eigenes Bild, was auch immer einfacher ist) und ein Hexgrid drüber legen kann. Um dann noch spielen zu können (sich auf der Karte bewegen) braucht man Tokens(vielleicht erstmal kein Bild sondern nur ein Kreis/Symbol und/oder Initiaile die man vergeben kann - z.B. T für Turid). Ein Bonus obendrauf wäre, wenn man eine Sounddatei für Ambience Effekte importieren und abspielen könnte - z.B. aus YouTube URL.
+
+#Scope
+
+Für den Scope fände ich es persönlich am besten wenn es ein Tool wäre, dass man runterladen und lokal benutzen kann. Allerdings wäre es auch von Vorteil, wenn es eine Webversion gäbe, die man vorzeigen und/oder als neugierige Person testen kann.
+
+---
+
+Name: Hex Alone
+Speicherkonzept: manueller JSON-Export/Import (wegen Cookie-Einstellung)
+
+MVP-Scope: 
+→ Karte laden ✅
+→ Tokens (frei positionierbar) 
+→ Speichern/Laden als Datei 
+→ Grid-Rendering (rein visuell)
