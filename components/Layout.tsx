@@ -3,6 +3,7 @@ import { MapCanvas } from './MapCanvas';
 import { Sidebar } from './Sidebar';
 import type { Token } from '../types';
 import { TokenMenu } from './TokenMenu';
+import { randomColor } from '../utils/randomColor';
 
 export function Layout() {
     const [mapImageUrl, setMapImageUrl] = useState<string | null>(null);
@@ -19,7 +20,7 @@ export function Layout() {
             id: crypto.randomUUID(),
             mapId: mapImageUrl ?? 'unknown',
             label: `Token ${tokens.length + 1}`,
-            color: '#c96a4e',
+            color: randomColor(),
             position: { x: 100, y: 100 },
             placed: false
         };
